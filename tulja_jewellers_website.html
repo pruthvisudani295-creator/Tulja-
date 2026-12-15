@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#11100e">
+<title>Tulja Jewellers | Manufacturer of Fancy Bangles</title>
+<meta name="description" content="Discover elegant fancy bangles from Tulja Jewellers. Retail and wholesale enquiries welcome.">
+<style>
+:root{--ink:#171512;--gold:#c8a45d;--gold2:#f0d99e;--cream:#f7f3ea;--muted:#bdb4a4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:#fff;font-family:Georgia,'Times New Roman',serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#11100eef;border-bottom:1px solid #c8a45d35;backdrop-filter:blur(12px)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px}.monogram{width:43px;height:43px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold2);font-size:20px;border-radius:50%}
+.brand strong{display:block;letter-spacing:2px;font-size:16px}.brand small{display:block;color:var(--muted);font:10px Arial,sans-serif;letter-spacing:1.5px;margin-top:4px}
+nav{display:flex;gap:27px;font:12px Arial,sans-serif;color:#e6dfd2}nav a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border:1px solid var(--gold);color:#171512;background:linear-gradient(135deg,var(--gold2),var(--gold));font:700 11px Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.outline{background:transparent;color:var(--gold2)}
+.hero{min-height:650px;display:grid;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 45%,#76532455 0,transparent 38%),linear-gradient(110deg,#171512 0%,#171512 48%,#272016 100%)}
+.hero:after{content:"";position:absolute;right:-8%;top:8%;width:56%;height:85%;border:1px solid #c8a45d35;border-radius:50%;transform:rotate(-25deg);box-shadow:0 0 0 28px #c8a45d08,0 0 0 58px #c8a45d06}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;position:relative;z-index:1;padding:85px 0}
+.eyebrow{color:var(--gold2);font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,76px);line-height:1.04;font-weight:400;margin:22px 0}.gold{color:var(--gold2);font-style:italic}
+.hero p{font:15px/1.9 Arial,sans-serif;color:#d0c8bb;max-width:510px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.art{height:440px;position:relative;display:grid;place-items:center}
+.orbit{width:340px;height:340px;border:1px solid #d7b66c88;border-radius:50%;position:absolute;box-shadow:0 0 50px #c8a45d18,inset 0 0 50px #c8a45d12}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #d7b66c55;border-radius:50%;inset:18px}.orbit:after{inset:38px}
+.bangle{width:230px;height:230px;border:18px ridge #d7b66c;border-radius:50%;transform:rotate(-22deg);box-shadow:inset 0 0 0 5px #8d6527,0 20px 50px #0009;position:relative;background:radial-gradient(circle,#171512 54%,transparent 56%)}
+.bangle:before{content:"";position:absolute;inset:8px;border:3px solid #f1d99b;border-radius:50%;box-shadow:0 0 0 5px #9a702f}
+.bangle:after{content:"✦  ✧  ✦  ✧  ✦";position:absolute;top:48%;left:5%;width:90%;text-align:center;color:#f5e4b8;font-size:17px;letter-spacing:7px;text-shadow:0 1px 4px #5c3d12}
+.art-label{position:absolute;bottom:5px;right:0;color:var(--gold2);font:10px Arial,sans-serif;letter-spacing:3px}
+section{padding:88px 0}.section-head{text-align:center;margin:0 auto 45px;max-width:650px}.section-head h2{font-size:clamp(32px,4vw,48px);font-weight:400;margin:13px 0}.section-head p{font:14px/1.8 Arial,sans-serif;color:var(--muted)}
+.collections{background:var(--cream);color:var(--ink)}.collections .section-head p{color:#6e675c}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid #e8dfcf;overflow:hidden}.card-art{height:245px;display:grid;place-items:center;background:radial-gradient(circle at 50% 50%,#594327,#1b1711 70%);position:relative}
+.card-art.marble{background:radial-gradient(circle at 30% 25%,#b9ad9a,#5d564e 52%,#26231f)}.card-art.classic{background:radial-gradient(circle at 55% 45%,#80602f,#22190e 72%)}
+.mini{width:130px;height:130px;border:12px ridge #d9b86e;border-radius:50%;box-shadow:0 8px 22px #0008;transform:rotate(-18deg);position:relative}.mini:after{content:"";position:absolute;inset:10px;border:2px solid #f8e4aa;border-radius:50%}
+.card-copy{padding:23px}.card-copy h3{font-size:23px;font-weight:400;margin:0 0 8px}.card-copy p{font:13px/1.7 Arial,sans-serif;color:#756d61;margin:0 0 15px}.more{font:11px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#8c692f}
+.about{background:#1d1a15}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.about-panel{padding:36px;border:1px solid #c8a45d66;background:linear-gradient(135deg,#332817,#171512);min-height:310px;display:flex;flex-direction:column;justify-content:center}.about-panel .tj{font-size:76px;color:var(--gold2);text-align:center;letter-spacing:8px}.about-panel p{text-align:center;color:#d0c5b3;font:11px Arial,sans-serif;letter-spacing:2px}
+.about h2{font-size:44px;font-weight:400;margin:15px 0}.about p{font:14px/1.9 Arial,sans-serif;color:#c9c1b4}.features{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:25px}.feature{border-top:1px solid #c8a45d55;padding-top:14px;color:var(--gold2);font-size:14px}.feature small{display:block;color:#bdb4a4;font:11px Arial,sans-serif;margin-top:6px}
+.wholesale{background:linear-gradient(120deg,#302416,#171512 65%);text-align:center}.wholesale p{max-width:650px;margin:0 auto 27px;color:#d0c8bb;font:14px/1.9 Arial,sans-serif}
+.contact{background:var(--cream);color:var(--ink)}.contact .section-head p{color:#6e675c}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:start}.contact-info{background:#1b1813;color:#fff;padding:32px}.contact-info h3{font-size:27px;font-weight:400;margin-top:0}.contact-info p{font:13px/1.8 Arial,sans-serif;color:#c9c1b4}.contact-line{border-top:1px solid #c8a45d55;padding:14px 0;font:13px Arial,sans-serif}.contact-line span{display:block;color:var(--gold2);font-size:10px;letter-spacing:1.5px;margin-bottom:6px}
+form{display:grid;gap:13px}input,textarea,select{width:100%;padding:15px;border:1px solid #d8cebd;background:#fff;color:#171512;font:13px Arial,sans-serif}textarea{min-height:115px;resize:vertical}form .btn{cursor:pointer}
+footer{padding:30px 0;background:#100f0d;color:#a99f8e;font:11px Arial,sans-serif}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot b{color:var(--gold2);letter-spacing:1.5px}
+.whatsapp{position:fixed;right:20px;bottom:20px;z-index:10;background:#1f9d59;color:white;border-radius:30px;padding:14px 18px;font:700 12px Arial,sans-serif;box-shadow:0 5px 25px #0006}
+@media(max-width:760px){nav{display:none}.nav{height:68px}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{padding:65px 0 35px;gap:0}.hero{min-height:auto}.art{height:340px}.orbit{width:270px;height:270px}.bangle{width:185px;height:185px;border-width:14px}.cards{grid-template-columns:1fr}.card-art{height:220px}section{padding:65px 0}.about-grid{gap:30px}.about-panel{min-height:240px}.about h2{font-size:36px}.whatsapp{right:12px;bottom:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="monogram">TJ</span><span><strong>TULJA JEWELLERS</strong><small>MANUFACTURER OF FANCY BANGLES</small></span></a>
+<nav><a href="#home">HOME</a><a href="#collections">COLLECTIONS</a><a href="#about">ABOUT</a><a href="#wholesale">WHOLESALE</a><a href="#contact">CONTACT</a></nav>
+<a class="btn outline" href="#contact">Enquire Now</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Tradition • Craft • Elegance</div><h1>Beauty in every<br><span class="gold">bangle.</span></h1>
+<p>Discover thoughtfully selected fancy bangles that bring timeless Indian elegance to every occasion. Tulja Jewellers welcomes retail and wholesale enquiries.</p>
+<div class="actions"><a class="btn" href="#collections">Explore Collection</a><a class="btn outline" href="#contact">Wholesale Enquiry</a></div></div>
+<div class="art" aria-label="Decorative gold bangle illustration"><div class="orbit"></div><div class="bangle"></div><div class="art-label">TULJA JEWELLERS · EST. WITH ELEGANCE</div></div>
+</div></section>
+<section class="collections" id="collections"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Our Collections</div><h2>Find your signature style</h2><p>Explore statement-making designs for celebrations, everyday wear and special moments.</p></div>
+<div class="cards">
+<article class="card"><div class="card-art"><div class="mini"></div></div><div class="card-copy"><h3>Fancy Bangles</h3><p>Elegant designs with a traditional touch, made to complement every occasion.</p><a class="more" href="#contact">Enquire about this collection →</a></div></article>
+<article class="card"><div class="card-art marble"><div class="mini"></div></div><div class="card-copy"><h3>Brass &amp; Marble</h3><p>A distinctive collection pairing rich metallic character with refined style.</p><a class="more" href="#contact">Enquire about this collection →</a></div></article>
+<article class="card"><div class="card-art classic"><div class="mini"></div></div><div class="card-copy"><h3>Traditional Styles</h3><p>Classic-inspired looks for festive dressing, gifting and celebrations.</p><a class="more" href="#contact">Enquire about this collection →</a></div></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid">
+<div class="about-panel"><div class="tj">TJ</div><p>TULJA JEWELLERS<br>MANUFACTURER OF FANCY BANGLES</p></div>
+<div><div class="eyebrow">The Tulja Story</div><h2>Rooted in tradition.<br><span class="gold">Made to be admired.</span></h2><p>Tulja Jewellers celebrates the beauty of Indian bangle styling. We bring together traditional inspiration and contemporary appeal for customers and trade partners.</p><div class="features"><div class="feature">Retail Enquiries<small>For individual customers</small></div><div class="feature">Wholesale Enquiries<small>For retailers and resellers</small></div><div class="feature">Bangle Collections<small>Explore styles and designs</small></div><div class="feature">Personal Assistance<small>Connect with our team</small></div></div></div>
+</div></section>
+<section class="wholesale" id="wholesale"><div class="wrap"><div class="eyebrow">Trade &amp; Partnerships</div><h2 style="font-size:clamp(32px,4vw,48px);font-weight:400;margin:14px 0">Grow your collection with us</h2><p>Are you a retailer, boutique owner or jewellery reseller? Connect with Tulja Jewellers for wholesale product enquiries and collection details.</p><a class="btn" href="#contact">Start a Wholesale Enquiry</a></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in Touch</div><h2>Let’s connect</h2><p>Tell us what you are looking for. Our team can help with product and wholesale enquiries.</p></div>
+<div class="contact-grid"><div class="contact-info"><h3>Tulja Jewellers</h3><p>Manufacturer of Fancy Bangles</p><div class="contact-line"><span>ENQUIRIES</span>Retail &amp; Wholesale</div><div class="contact-line"><span>LOCATION</span>Rajkot, Gujarat, India</div><div class="contact-line"><span>WHATSAPP</span>Update your WhatsApp number to activate direct ordering.</div><div class="contact-line"><span>INSTAGRAM</span><a href="https://www.instagram.com/tulja_jewellers/" target="_blank" rel="noopener">@tulja_jewellers ↗</a></div></div>
+<form id="enquiry"><input name="name" placeholder="Your name" required><input name="phone" placeholder="Phone / WhatsApp number" required><select name="interest"><option value="Retail enquiry">Retail enquiry</option><option value="Wholesale enquiry">Wholesale enquiry</option><option value="Product catalogue">Product catalogue</option><option value="Other">Other</option></select><textarea name="message" placeholder="Tell us which designs or collection you are interested in"></textarea><button class="btn" type="submit">Send Enquiry</button><p style="font:11px/1.6 Arial,sans-serif;color:#756d61;margin:0">This form opens your email app. Add your business email address in the website code to receive enquiries.</p></form>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span><b>TULJA JEWELLERS</b> · Manufacturer of Fancy Bangles</span><span>© <span id="year"></span> Tulja Jewellers. All rights reserved.</span></div></footer>
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">WhatsApp Us</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('enquiry').addEventListener('submit',function(e){e.preventDefault();const d=new FormData(this);const subject=encodeURIComponent('Tulja Jewellers - '+d.get('interest'));const body=encodeURIComponent('Name: '+d.get('name')+'\nPhone: '+d.get('phone')+'\nInterest: '+d.get('interest')+'\nMessage: '+d.get('message'));window.location.href='mailto:YOUR-EMAIL@example.com?subject='+subject+'&body='+body;});
+</script>
+</body></html>
